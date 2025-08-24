@@ -1,0 +1,79 @@
+body {
+    background-color: #fdf6e3 !important;
+}
+
+h1 {
+    font-family: "Dancing Script", cursive;
+    text-align: center;
+    padding-top: 50px;
+}
+h6{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.quote {
+    font-style: italic;
+    text-align: center;
+}
+
+.img {
+    float: left;
+    width: 100px;
+    margin: 10px 10px ;
+}
+
+h2 {
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bolder;
+    padding-top: 50px;
+}
+h3{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.author {
+    font-style: italic;
+}
+
+p {
+    margin: 20px;
+
+}
+
+.line {
+    background-color: darkred;
+    height: 3px;
+    border: none;
+    margin-top: 5px;
+}
+.card:hover{
+     transform: scale(1.08);
+}
+.book-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.book-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+}
+
+.book-info {
+  position: absolute;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.75);
+  width: 100%;
+  color: white;
+  padding: 10px;
+  text-align: center;
+  transition: 0.3s ease;
+  opacity: 1;
+}
+
+.hidden {
+  opacity: 0;
+}
